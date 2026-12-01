@@ -26,7 +26,8 @@ SECRET_KEY = 'django-insecure-apm*ot)sv93k8z!4e7ua$n++)x2(6cjh**5@7#lmax&^5#3u@l
 DEBUG = False
 # DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'testserver']
+# ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'testserver']
+ALLOWED_HOSTS = ['uga-cloud.com', 'www.uga-cloud.com']
 
 
 # Application definition
